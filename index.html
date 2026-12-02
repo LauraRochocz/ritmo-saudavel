@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RitmoSaudável | Hidratação e Pausas Inteligentes no PC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">💧 Ritmo<span>Saudável</span></div>
+    <nav>
+      <a href="#problema">Por que usar?</a>
+      <a href="#simulador">Testar Agora</a>
+      <a href="#cadastro" class="btn-nav">Baixar Grátis</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge">Extensão Gratuita para Navegador</span>
+        <h1>Foco total na tela, sem esquecer da sua saúde.</h1>
+        <p>Receba lembretes inteligentes para beber água e alongar o corpo sem quebrar o seu ritmo de trabalho ou estudo.</p>
+        <div class="hero-buttons">
+          <a href="#simulador" class="btn-primary">Testar Simulador</a>
+          <a href="#problema" class="btn-secondary">Saiba Mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="problema" class="features">
+      <h2>O que horas seguidas no PC fazem com você?</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>🧠 Fadiga Mental</h3>
+          <p>A desidratação leve já reduz sua concentração e memória em até 20%.</p>
+        </div>
+        <div class="card">
+          <h3>👀 Vista Cansada</h3>
+          <p>Olhar fixo para o monitor resseca os olhos e causa dores de cabeça frequentes.</p>
+        </div>
+        <div class="card">
+          <h3>🪑 Tensão Muscular</h3>
+          <p>Ficar sentado sem pausas sobrecarrega a lombar, pescoço e punhos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulador" class="interactive-section">
+      <h2>Experimente na Prática</h2>
+      <div class="tools-container">
+        
+        <div class="tool-box">
+          <h3>1. Calcule sua meta diária</h3>
+          <p>Descubra quanto de água você precisa enquanto está no PC:</p>
+          <div class="input-group">
+            <input type="number" id="pesoInput" placeholder="Seu peso (kg)" min="30" max="250">
+            <button id="btnCalcularAgua">Calcular</button>
+          </div>
+          <p id="resultadoAgua" class="result-text"></p>
+        </div>
+
+        <div class="tool-box">
+          <h3>2. Teste o Alerta de Pausa</h3>
+          <p>Clique para simular um ciclo rápido de 5 segundos:</p>
+          <div class="timer-display" id="timerDisplay">00:05</div>
+          <button id="btnIniciarTimer">Iniciar Teste Rápido</button>
+          <p id="statusTimer" class="result-text"></p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="cadastro" class="cta-section">
+      <h2>Comece a cuidar da sua rotina hoje</h2>
+      <p>Deixe seu e-mail para receber o link de instalação e dicas semanais de ergonomia.</p>
+      <form id="formCadastro" novalidate>
+        <input type="email" id="emailInput" placeholder="Digite seu melhor e-mail" required>
+        <button type="submit">Quero o RitmoSaudável</button>
+      </form>
+      <p id="feedbackForm" class="feedback-text"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 RitmoSaudável — Projeto Acadêmico de Saúde Digital.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
